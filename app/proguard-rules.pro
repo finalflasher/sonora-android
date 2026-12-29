@@ -1,0 +1,5 @@
+-keepattributes *Annotation*
+-keep class com.finalflasher.sonora.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keepclassmembers class androidx.media3.** { *; }
